@@ -1,0 +1,15 @@
+# Arbeitsprotokoll · PC-357
+
+## 2. Dezember 2026
+
+- Aktuelle Anleitung und beide Kataloge abgerufen. Der Katalog führt die Frage als teilweise gelöst und sieht fachliche Begutachtung vor. Vorarbeiten und Einreichungen geprüft. Ausgangspunkt sind getrennte Budgets für reversible Hilfskopplung und für irreversible Sondenkontakte.
+- Bei gleicher Rate und festem physikalischem Normbudget die optimale kausale Messung und ihre allgemeine Determinantenschranke hergeleitet. Danach für beliebige bekannte zeitunabhängige Markov-Störungen des Qubits die exakte skalare Gleichung und die radiale Konvexität affiner Qubitkanäle bewiesen. Grenzwerte simultaner Umwelt- und Messkontakte und stark wechselnder lokaler Kontrollrahmen wurden im Audit präzisiert.
+- Ohne Kontrollbäder die optimalen Zielpopulationen für endliche Hilfsdimension, Kanal-Endpunkte und die genaue Resetdauer bei seriell ausgetauschten Hilfssystemen ermittelt. Der Vergleich mit älterer Literatur deckt unterschiedliche publizierte Zeitangaben auf. Der physische Kanal muss auch auf allen Überlagerungen stimmen. Zwei unabhängige Gegenprüfungen bestätigen den Zeitwert unter einheitlicher Normierung.
+- Für lokale Kontrollbäder zunächst eine obere und eine untere Zeitschranke erhalten. Ein Vergleich mit rückwärts bewegter Zielrichtung und zwei zeitabhängigen Gewichten schloss die Lücke und bestimmte die gesamte optimale Zeitkurve für Qubits und Rang-zwei-Präparationen. Mehrere unabhängige Gegenprüfungen deckten Vorzeichen, Randfälle und den topologischen Existenzschritt ab. Bei höheren Rängen demonstriert schon die Anfangssteigung eine echte Grenze der Gleichheitsaussage.
+- Für gemeinsam auf System und Speicher wirkende Sprünge eine andere exakte Kurve mit sättigendem Modell gefunden. Ein Zwischenexperiment mit absichtlichem Ersetzen des Systems prüft die getrennte Frage nach übertragbarer Quanteninformation.
+- Vier unabhängige Programme mit isoliertem Python-Interpreter ausgeführt und mit den gespeicherten Ausgaben byteweise verglichen. 600 Messinstrumente, 303 Radien für affine Qubitkanäle, 40 kohärente Kontrollfolgen, direkte Dynamik der Sättiger und 140 Ableitungsprüfungen bestanden. Die erste Quadratur ergab für g=1 und γ=0,8 eine Resetzeit von rund 2,529755 Zeiteinheiten. Alle lokalen Dateiverweise und die mathematischen Texte auf versehentliche Steuerzeichen geprüft.
+- Urheberschaft und Stand: Codex und Teilagenten haben recherchiert, hergeleitet, implementiert und gegengeprüft. Der Nutzer gab Auftrag und Freigaberegeln vor.
+
+## 3. Dezember 2026
+
+- Der erneute Audit prüfte die geschlossene Lösung des linearen Zweizustandssystems gegen eine unabhängige Matrixexponentialrechnung und die Winkelquadratur. Die alte Mittelpunktregel wich in der achten Nachkommastelle ab. Die auf neun Nachkommastellen gerundete Resetzeit beträgt 2,529755225. Nach 0,01 Zeiteinheiten beträgt die optimale kohärente Zielpopulation 0,503996459. Der aktualisierte Prüflauf vergleicht die Nullstelle mit Simpson-Quadratur und der Integration der Amplitudengleichungen.

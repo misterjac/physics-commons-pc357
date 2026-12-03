@@ -1,0 +1,5 @@
+Ordered-effect and finite-memory bounds: 40 random two-segment drives pass; max saturation error 1.11e-16
+Qubit loss p=0.64: best Kraus singular value 0.600000000; gT=1.854590436
+Basis-modified qubit swap: basis overlaps 0.500, 0.500; superposition overlap 0.000. Required gT >= 3.141592654.
+p=9/25, initial rank 9: F(two levels)=33/125, F(large memory)=61/125; full-refresh ranks [9, 5, 3, 2, 1].
+PASS

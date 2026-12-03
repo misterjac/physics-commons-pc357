@@ -1,0 +1,11 @@
+Joint jump controlled by physical rotating weights
+g=0.0 gamma=1.0 T= 2.0  failure=0.135335283  GKSL error=5.79e-13
+g=0.0 gamma=1.0 T= 5.0  failure=0.005131416  GKSL error=4.72e-12
+g=0.0 gamma=1.0 T= 7.0  failure=0.000000000  GKSL error=8.88e-12
+g=0.8 gamma=0.0 T= 1.0  failure=0.848353355  GKSL error=1.53e-14
+g=0.8 gamma=1.0 T= 0.3  failure=0.729344099  GKSL error=5.55e-16
+g=0.8 gamma=1.0 T= 2.0  failure=0.022853953  GKSL error=1.53e-12
+g=2.0 gamma=0.5 T= 2.0  failure=0.000000000  GKSL error=6.86e-12
+Local baths g=1 gamma=0.8: T=0.01 MBC 0.588731925 > CFC 0.503996459
+Local baths reset time witness 2.529755225; MBC at same time 0.999923746
+PASS
